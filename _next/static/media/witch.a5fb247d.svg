@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+  <defs>
+    <linearGradient id="silk" x1="0" x2="1" y1=".2" y2=".5">
+      <stop stop-color="#240b4b"/><stop offset=".26" stop-color="#7430be"/><stop offset=".41" stop-color="#a064f5"/><stop offset=".63" stop-color="#6122a7"/><stop offset=".89" stop-color="#2a0b50"/><stop offset="1" stop-color="#6622ab"/>
+    </linearGradient>
+    <linearGradient id="brim" x2="0" y2="1">
+      <stop stop-color="#572196"/><stop offset=".55" stop-color="#a568ef"/><stop offset=".8" stop-color="#552092"/><stop offset="1" stop-color="#250a45"/>
+    </linearGradient>
+    <linearGradient id="ribbon">
+      <stop stop-color="#98094e"/><stop offset=".3" stop-color="#ff4285"/><stop offset=".44" stop-color="#ff93b5"/><stop offset=".72" stop-color="#ee1969"/><stop offset="1" stop-color="#890145"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".35" y2="1">
+      <stop stop-color="#fff6b9"/><stop offset=".35" stop-color="#ffb31e"/><stop offset=".55" stop-color="#ffed86"/><stop offset="1" stop-color="#ff8319"/>
+    </linearGradient>
+    <path id="star" fill="#ffef9b" d="M0-15Q2-2 12 0Q2 2 0 15Q-2 2-12 0Q-2-2 0-15"/>
+  </defs>
+  <path fill="#300e4f" d="M5 229Q220 149 468 219C497 282 371 293 245 283S35 307 5 229"/>
+  <path fill="url(#brim)" stroke="#d598ff" stroke-width="3" d="M6 224Q98 219 144 187L336 184Q412 230 468 211C498 224 420 283 362 279Q240 250 116 284C49 293-12 228 6 224"/>
+  <path fill="url(#silk)" d="M91 235Q129 199 154 132L143 125Q184 51 265 14C311-8 341 11 361 41Q379 69 426 66Q387 115 313 78Q300 116 334 141L323 148Q353 209 385 234Q229 210 91 235"/>
+  <path fill="#300651" opacity=".6" d="M143 125Q220 126 260 101Q224 131 154 132M313 78Q270 56 255 98Q257 47 312 60Q362 82 392 80Q365 96 313 78M334 141L323 148L247 139Z"/>
+  <path fill="#e2b2ff" opacity=".55" d="M164 112Q216 31 304 16Q227 47 164 112M328 22Q365 70 397 67Q363 77 328 22"/>
+  <path fill="url(#ribbon)" d="M132 181Q208 156 340 177L376 226Q213 206 100 230Z"/>
+  <g transform="translate(229 195) rotate(-3)">
+    <rect x="-35" y="-27" width="70" height="54" rx="12" fill="#611053" stroke="#4a0946" stroke-width="12"/>
+    <rect x="-35" y="-29" width="70" height="54" rx="12" fill="url(#ribbon)" stroke="url(#gold)" stroke-width="10"/>
+    <path d="M0-3H36" stroke="#ffda68" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <path fill="url(#gold)" d="M255 72A32 32 0 1 1 216 70A26 26 0 1 0 255 72"/>
+  <use href="#star" x="282" y="48"/><use href="#star" x="180" y="149"/><use href="#star" x="286" y="124"/><use href="#star" x="200" y="167"/>
+  <path fill="#ffc0ff" d="M14 232Q49 260 107 257Q47 270 14 232M390 250Q438 244 461 222Q449 241 390 250"/>
+</svg>
