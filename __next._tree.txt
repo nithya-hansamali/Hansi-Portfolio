@@ -3,5 +3,5 @@
 :HL["/Hansi-Portfolio/_next/static/media/c2340c09fdb16983-s.p.woff","font",{"crossOrigin":"","type":"font/woff"}]
 :HL["/Hansi-Portfolio/_next/static/media/c769b9ad37242ab7-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/Hansi-Portfolio/_next/static/css/8fd99032d14028d6.css","style"]
-:HL["/Hansi-Portfolio/_next/static/css/aed17e874b41c0d8.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"GqjBGEkQ97QlDjCvrrQ6R"}
+:HL["/Hansi-Portfolio/_next/static/css/eb41c7b70386ac8b.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"bm0WAcdSxPOwbC4aqjS4B"}
