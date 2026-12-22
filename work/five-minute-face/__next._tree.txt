@@ -5,4 +5,4 @@
 :HL["/Hansi-Portfolio/_next/static/css/8fd99032d14028d6.css","style"]
 :HL["/Hansi-Portfolio/_next/static/css/09ad943b9cb39201.css","style"]
 :HL["/Hansi-Portfolio/images/beauty.webp","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"work","param":null,"prefetchHints":0,"slots":{"children":{"name":"slug","param":{"type":"d","key":"five-minute-face","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"HGuZOlIHwNAahzUaUb3CW"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"work","param":null,"prefetchHints":0,"slots":{"children":{"name":"slug","param":{"type":"d","key":"five-minute-face","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"74FBp4r8fVm2RahBFDme2"}
