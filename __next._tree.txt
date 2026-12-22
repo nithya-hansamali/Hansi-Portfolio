@@ -4,4 +4,4 @@
 :HL["/Hansi-Portfolio/_next/static/media/c769b9ad37242ab7-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/Hansi-Portfolio/_next/static/css/8fd99032d14028d6.css","style"]
 :HL["/Hansi-Portfolio/_next/static/css/09ad943b9cb39201.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"8PpwRXXRGL1Nmn0QVu-fi"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"LTl1fwfHPPljDgleTu_1e"}
