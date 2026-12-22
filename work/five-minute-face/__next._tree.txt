@@ -1,0 +1,8 @@
+:HL["/Hansi-Portfolio/_next/static/media/ae798fbcd31d4786-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Hansi-Portfolio/_next/static/media/bd2e31d9f13a7622-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Hansi-Portfolio/_next/static/media/c2340c09fdb16983-s.p.woff","font",{"crossOrigin":"","type":"font/woff"}]
+:HL["/Hansi-Portfolio/_next/static/media/c769b9ad37242ab7-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Hansi-Portfolio/_next/static/css/8fd99032d14028d6.css","style"]
+:HL["/Hansi-Portfolio/_next/static/css/a8d52b6ce0f02e91.css","style"]
+:HL["/Hansi-Portfolio/images/beauty.webp","image"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"work","param":null,"prefetchHints":0,"slots":{"children":{"name":"slug","param":{"type":"d","key":"five-minute-face","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"98eT-eKao7wNZ6XIUMEtW"}

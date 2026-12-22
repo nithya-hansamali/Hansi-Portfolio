@@ -1,0 +1,8 @@
+1:"$Sreact.fragment"
+2:I[9134,["500","static/chunks/500-c99b8dfd3de17c86.js","774","static/chunks/app/work/%5Bslug%5D/page-168db868bb8df11e.js"],"GlyphText"]
+3:I[8500,["500","static/chunks/500-c99b8dfd3de17c86.js","774","static/chunks/app/work/%5Bslug%5D/page-168db868bb8df11e.js"],""]
+4:I[484,[],"OutletBoundary"]
+5:"$Sreact.suspense"
+:HL["/Hansi-Portfolio/images/travel.webp","image"]
+0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"page","className":"page","tabIndex":-1,"children":[["$","section",null,{"className":"pg-hero","children":["$","div",null,{"className":"wrap","children":[["$","$L2",null,{"as":"h1","className":"pg-h","text":"Off the Amalfi Coast","underline":true}],["$","p",null,{"className":"pg-lead","children":"Travel · 2026"}]]}]}],["$","article",null,{"className":"story wrap","children":[["$","img",null,{"src":"/Hansi-Portfolio/images/travel.webp","alt":"Off the Amalfi Coast"}],["$","div",null,{"children":[["$","p",null,{"children":"We caught the first boat out of Positano with two lemon pastries in a paper bag. My favorite frame came just as we pulled away from the harbor, before the wind took my hat."}],["$","$L3",null,{"className":"pill pill-solid","href":"/work/rose","children":"Next story"}]," ",["$","$L3",null,{"className":"pill pill-line","href":"/work","children":"All work"}]]}]]}]]}],null,["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"98eT-eKao7wNZ6XIUMEtW"}
+6:null

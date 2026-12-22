@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[9134,["500","static/chunks/500-c99b8dfd3de17c86.js","774","static/chunks/app/work/%5Bslug%5D/page-168db868bb8df11e.js"],"GlyphText"]
+3:I[8500,["500","static/chunks/500-c99b8dfd3de17c86.js","774","static/chunks/app/work/%5Bslug%5D/page-168db868bb8df11e.js"],""]
+4:I[484,[],"OutletBoundary"]
+5:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"page","className":"page","tabIndex":-1,"children":[["$","section",null,{"className":"pg-hero","children":["$","div",null,{"className":"wrap","children":[["$","$L2",null,{"as":"h1","className":"pg-h","text":"The weekend edit","underline":true}],["$","p",null,{"className":"pg-lead","children":"Lifestyle · 2026"}]]}]}],["$","article",null,{"className":"story wrap","children":[["$","video",null,{"controls":true,"playsInline":true,"src":"/Hansi-Portfolio/images/weekend.mp4","poster":"/Hansi-Portfolio/images/coast.webp","aria-label":"The weekend edit"}],["$","div",null,{"children":[["$","p",null,{"children":"A silent postcard from my weekend. A bright suit on a busy street, perfume in the afternoon light and a drive with the windows down."}],["$","$L3",null,{"className":"pill pill-solid","href":"/work/amalfi","children":"Next story"}]," ",["$","$L3",null,{"className":"pill pill-line","href":"/work","children":"All work"}]]}]]}]]}],null,["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"98eT-eKao7wNZ6XIUMEtW"}
+6:null
