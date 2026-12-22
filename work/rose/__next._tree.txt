@@ -5,4 +5,4 @@
 :HL["/Hansi-Portfolio/_next/static/css/8fd99032d14028d6.css","style"]
 :HL["/Hansi-Portfolio/_next/static/css/a8d52b6ce0f02e91.css","style"]
 :HL["/Hansi-Portfolio/images/perfume.webp","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"work","param":null,"prefetchHints":0,"slots":{"children":{"name":"slug","param":{"type":"d","key":"rose","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"98eT-eKao7wNZ6XIUMEtW"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"work","param":null,"prefetchHints":0,"slots":{"children":{"name":"slug","param":{"type":"d","key":"rose","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"rFTBPx-KtLBhgvQ3Noscd"}
