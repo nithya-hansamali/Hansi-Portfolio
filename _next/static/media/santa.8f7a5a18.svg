@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 320">
+  <defs>
+    <linearGradient id="velvet" x1="0" y1="0" x2=".83" y2=".6">
+      <stop stop-color="#99072c"/><stop offset=".31" stop-color="#ff4866"/><stop offset=".52" stop-color="#f81c4b"/><stop offset=".84" stop-color="#d00634"/><stop offset="1" stop-color="#850526"/>
+    </linearGradient>
+    <linearGradient id="fur" x1=".4" y1="0" x2=".5" y2="1">
+      <stop stop-color="#fff"/><stop offset=".38" stop-color="#fffaf3"/><stop offset=".77" stop-color="#ffdfdc"/><stop offset="1" stop-color="#d48391"/>
+    </linearGradient>
+    <radialGradient id="puff" cx=".34" cy=".25" r=".75">
+      <stop stop-color="white"/><stop offset=".62" stop-color="#fff4e6"/><stop offset="1" stop-color="#edb3b9"/>
+    </radialGradient>
+    <linearGradient id="fold" x1="0" y1="0" x2="1" y2=".4">
+      <stop stop-color="#690322"/><stop offset=".43" stop-color="#c50434"/><stop offset="1" stop-color="#ff5572"/>
+    </linearGradient>
+    <path id="glint" d="M0-13Q1-1 10 0Q1 1 0 13Q-1 1-10 0Q-1-1 0-13" fill="#fff2be"/>
+  </defs>
+  <path fill="url(#velvet)" d="M40 259C49 170 85 95 179 40Q226 6 282 11C347 14 405 87 412 148L375 166Q332 110 302 111C296 150 334 170 333 235Z"/>
+  <path fill="url(#fold)" d="M240 118C275 19 318 32 348 51Q393 88 413 147L382 169Q357 114 302 111C296 136 316 166 323 184Q264 125 285 78Z"/>
+  <path fill="#fff" opacity=".26" d="M77 169Q113 69 232 30Q139 79 77 169M306 28Q367 44 397 124Q362 60 306 28"/>
+  <path fill="#890426" opacity=".45" d="M55 209Q131 152 212 163Q110 181 55 209M294 206Q263 177 220 170Q286 168 306 189Z"/>
+  <g>
+    <use href="#glint" x="152" y="115"/><use href="#glint" x="244" y="53"/>
+    <use href="#glint" x="110" y="166"/><use href="#glint" x="220" y="144"/>
+  </g>
+  <path fill="url(#fur)" stroke="#fff6f4" stroke-width="2" d="M26 246Q22 224 46 219Q50 209 75 207Q86 197 107 199Q122 188 152 191Q171 184 201 190Q224 184 245 193Q262 189 283 200Q303 196 316 210Q345 214 346 232Q364 248 353 266Q358 286 338 296Q323 308 302 296Q288 297 275 289Q254 290 240 282Q216 285 203 279Q181 285 163 279Q140 288 123 284Q107 294 86 293Q66 307 53 301Q31 311 19 287Q7 269 26 246"/>
+  <path d="M43 241Q176 178 326 233Q178 198 43 241" fill="white"/>
+  <path fill="url(#puff)" d="M369 116Q368 100 390 100Q407 88 417 102Q438 97 440 118Q460 131 447 148Q453 170 432 173Q426 192 404 182Q386 195 376 174Q354 171 359 153Q340 137 369 116"/>
+</svg>
