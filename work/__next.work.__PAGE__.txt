@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
-2:I[9134,["500","static/chunks/500-c99b8dfd3de17c86.js","246","static/chunks/app/work/page-edeb5776c4488590.js"],"GlyphText"]
-3:I[6606,["500","static/chunks/500-c99b8dfd3de17c86.js","246","static/chunks/app/work/page-edeb5776c4488590.js"],"WorkGrid"]
-4:I[484,[],"OutletBoundary"]
+2:I[8918,["111","static/chunks/111-30a96dbc719d03ea.js","246","static/chunks/app/work/page-b7e281f622ae402f.js"],"GlyphText"]
+3:I[3942,["111","static/chunks/111-30a96dbc719d03ea.js","246","static/chunks/app/work/page-b7e281f622ae402f.js"],"WorkGrid"]
+4:I[9788,[],"OutletBoundary"]
 5:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"page","className":"page","tabIndex":-1,"children":[["$","section",null,{"className":"wk-hero","children":["$","div",null,{"className":"wrap","children":[["$","$L2",null,{"as":"h1","className":"wk-h","text":"Work","underline":true,"children":["$","span",null,{"className":"wk-dot","children":"."}]}],["$","p",null,{"className":"wk-lead","children":"A few favorites from my camera roll. Explore the outfits, beauty edits and places behind each story."}]]}]}],["$","section",null,{"className":"wk-sec","children":["$","div",null,{"className":"wrap","children":["$","$L3",null,{}]}]}]]}],null,["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"rFTBPx-KtLBhgvQ3Noscd"}
+0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"page","className":"page","tabIndex":-1,"children":[["$","section",null,{"className":"wk-hero","children":["$","div",null,{"className":"wrap","children":[["$","$L2",null,{"as":"h1","className":"wk-h","text":"Work","underline":true,"children":["$","span",null,{"className":"wk-dot","children":"."}]}],["$","p",null,{"className":"wk-lead","children":"A few favorites from my camera roll. Explore the outfits, beauty edits and places behind each story."}]]}]}],["$","section",null,{"className":"wk-sec","children":["$","div",null,{"className":"wrap","children":["$","$L3",null,{}]}]}]]}],null,["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"wEW4MBrXLnkCTLRxDVhrh"}
 6:null
